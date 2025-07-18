@@ -313,10 +313,9 @@ Navigate to:
 
 ### 2. Initial Setup
 
-1. **Create Admin User** (if required)
-2. **Configure TAK Server** - Add your first TAK server
-3. **Test Connection** - Verify TAK server connectivity
-4. **Create Stream** - Set up your first data stream
+1. **Configure TAK Server** - Add your first TAK server
+2. **Test Connection** - Verify TAK server connectivity
+3. **Create Stream** - Set up your first data stream
 
 ### 3. Configure Firewall
 
@@ -328,14 +327,3 @@ sudo ufw allow 443/tcp
 # Allow custom port (if not using nginx)
 sudo ufw allow 5000/tcp
 ```
-
-## Next Steps
-
-- **[[Configuration Guide](https://claude.ai/chat/Configuration)](Configuration)** - Configure TAK servers and streams
-- **[[Security Guide](https://claude.ai/chat/Security)](Security)** - Secure your installation
-- **[[Monitoring Guide](https://claude.ai/chat/Monitoring)](Monitoring)** - Set up monitoring and alerting
-- **[[Backup Guide](https://claude.ai/chat/Backup-Recovery)](Backup-Recovery)** - Configure backup strategies
-
-## Troubleshooting
-
-If you encounter issues during installation, see the **[[Troubleshooting Guide](https://claude.ai/chat/Troubleshooting)](Troubleshooting)** for common solutions.
