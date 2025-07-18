@@ -18,13 +18,13 @@ New to TrakBridge? Start here:
 
 ## Supported Providers
 
-| Provider | Status | Documentation |
-|----------|---------|---------------|
-| **Garmin InReach** | ✅ Available | [Setup Guide](Providers-Garmin-InReach) |
-| **SPOT Tracker** | ✅ Available | [Setup Guide](Providers-SPOT-Tracker) |
-| **Traccar** | ✅ Available | [Setup Guide](Providers-Traccar) |
-| **Deepstate** | 🚧 Planned | Coming Soon |
-| **LiveUAMap** | 🚧 Planned | Coming Soon |
+| Provider | Status |
+|----------|---------|
+| **Garmin InReach** | ✅ Available |
+| **SPOT Tracker** | ✅ Available |
+| **Traccar** | ✅ Available | 
+| **Deepstate** | 🚧 Planned |
+| **LiveUAMap** | 🚧 Planned |
 
 ## Need Help?
 
