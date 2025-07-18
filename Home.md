@@ -6,7 +6,7 @@ Welcome to the TrakBridge documentation! This wiki provides comprehensive guides
 
 New to TrakBridge? Start here:
 
-- **[Installation Guide](Installation)** - Complete setup instructions for Docker and Python
+- **[Installation Guide](Installation-Guide)** - Complete setup instructions for Docker and Python
 - **[Quick Start](Quick-Start)** - Get up and running in 5 minutes
 - **[Configuration Guide](Configuration)** - Configure TAK servers and data streams
 
