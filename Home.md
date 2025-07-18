@@ -16,7 +16,7 @@ New to TrakBridge? Start here:
 - **[API Reference](API-Reference)** - Complete API documentation
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
-## 🔌 Supported Providers
+## Supported Providers
 
 | Provider | Status | Documentation |
 |----------|---------|---------------|
