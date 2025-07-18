@@ -1,5 +1,3 @@
-# Configuration Guide
-
 This guide covers all configuration aspects of TrakBridge, from basic setup to advanced options.
 
 ## Environment Variables
