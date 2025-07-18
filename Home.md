@@ -35,9 +35,9 @@ New to TrakBridge? Start here:
 ## Quick Reference
 
 ### System Requirements
-- **Docker**: Docker Engine 20.10+ and Docker Compose 2.0+
+- **Docker**: Docker Engine 28.0.0+ and Docker Compose 2.0+
 - **Python**: Python 3.12+ (for development)
-- **Database**: PostgreSQL 13+, MySQL 8+, or SQLite 3.35+
+- **Database**: PostgreSQL 15+, MySQL 8+, or SQLite 3.35+
 
 ### Default Ports
 - **Web Interface**: 5000 (HTTP) / 443 (HTTPS)
