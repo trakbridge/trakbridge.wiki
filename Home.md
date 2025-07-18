@@ -29,7 +29,6 @@ New to TrakBridge? Start here:
 ## Need Help?
 
 - **[Troubleshooting Guide](Troubleshooting)** - Common issues and solutions
-- **[FAQ](FAQ)** - Frequently asked questions
 - **[GitHub Issues](https://github.com/emfoursolutions/trakbridge/issues)** - Report bugs or request features
 - **[Discussions](https://github.com/emfoursolutions/trakbridge/discussions)** - Community support
 
