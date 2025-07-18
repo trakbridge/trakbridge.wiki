@@ -1,5 +1,3 @@
-# TrakBridge Wiki
-
 Welcome to the TrakBridge documentation! This wiki provides comprehensive guides for installation, configuration, and operation of TrakBridge.
 
 ## 🚀 Getting Started
