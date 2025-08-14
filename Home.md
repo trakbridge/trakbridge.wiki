@@ -23,7 +23,7 @@ New to TrakBridge? Start here:
 | **Garmin InReach** | ✅ Available |
 | **SPOT Tracker** | ✅ Available |
 | **Traccar** | ✅ Available | 
-| **Deepstate** | 🚧 Planned |
+| **Deepstate** | ✅ Available |
 | **LiveUAMap** | 🚧 Planned |
 
 ## Need Help?
