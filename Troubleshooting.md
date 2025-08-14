@@ -1,9 +1,7 @@
 ## Logging and Monitoring
 
 ### Log Files
-- `logs/app.log` - Main application log
-- `logs/streams.log` - Stream-specific logs
-- `logs/errors.log` - Error logs
+- `logs/trakbridge.log` - Main application log
 
 ### Monitoring Features
 - Real-time stream status updates
