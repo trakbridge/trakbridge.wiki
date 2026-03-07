@@ -31,6 +31,14 @@ The Discord Handler Plugin forwards CoT messages received from TAK servers to Di
 5. Give it a name and copy the **Webhook URL**
 6. Paste the URL into the TrakBridge plugin configuration
 
+### Bot Username
+
+When set, this overrides the default name configured on the Discord webhook. The bot will post messages using this username instead. This is useful if you want different TrakBridge streams to post under different names in the same channel (e.g., "TrakBridge Alerts" vs "TrakBridge Chat"). If left blank, the webhook's default name is used.
+
+### Bot Avatar URL
+
+When set, this overrides the default avatar configured on the Discord webhook. Provide a direct URL to a publicly accessible image (PNG, JPG, or GIF). The image appears as the bot's profile picture next to each message. If left blank, the webhook's default avatar is used.
+
 <img width="1138" height="787" alt="image" src="https://github.com/user-attachments/assets/d7f93e90-c140-449e-858e-51a465720c2c" />
 
 ## Message Format Options
@@ -177,6 +185,15 @@ The geofence is a geographic bounding box that filters messages by location. Onl
 | North / South / East / West | Bounding box coordinates |
 
 An interactive Leaflet map is provided in the UI for drawing the geofence boundary visually.
+
+<img width="1140" height="758" alt="image" src="https://github.com/user-attachments/assets/69302423-8a8b-42ef-9513-e72530cb9f5c" />
+
+### Rich Embeds
+<img width="194" height="165" alt="image" src="https://github.com/user-attachments/assets/94bee7b0-a490-4cfa-aaf9-dd670a835220" />
+
+### Simple Text
+<img width="362" height="31" alt="image" src="https://github.com/user-attachments/assets/bebe5626-6a6c-4b97-9fae-c535ed26e52e" />
+
 
 ### Behaviour
 
