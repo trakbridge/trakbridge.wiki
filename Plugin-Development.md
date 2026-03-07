@@ -2,7 +2,9 @@
 
 ## Overview
 
-TrakBridge provides an extensible plugin architecture for integrating various GPS tracking devices, OSINT platforms, and emergency management systems. This guide covers developing custom plugins, understanding the plugin categorization system, and implementing secure, maintainable integrations.
+TrakBridge provides an extensible plugin architecture for integrating various GPS tracking devices, OSINT platforms, and emergency management systems. This guide covers developing custom **input** plugins that fetch data from external sources and send it to TAK servers.
+
+For **output handler plugins** (receiving CoT from TAK and forwarding to external systems like IRC, Discord, or Slack), see the [Handler Plugin Development](Handler-Plugin-Development) guide.
 
 ## Plugin Architecture
 
