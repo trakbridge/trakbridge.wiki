@@ -31,6 +31,8 @@ The Discord Handler Plugin forwards CoT messages received from TAK servers to Di
 5. Give it a name and copy the **Webhook URL**
 6. Paste the URL into the TrakBridge plugin configuration
 
+<img width="1138" height="787" alt="image" src="https://github.com/user-attachments/assets/d7f93e90-c140-449e-858e-51a465720c2c" />
+
 ## Message Format Options
 
 ### Simple Text
