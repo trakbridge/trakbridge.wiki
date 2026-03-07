@@ -99,6 +99,28 @@ Use the built-in connection tester:
 2. **Validate Certificate**: Confirms certificate is valid and trusted
 3. **Full Test**: Complete connection test with authentication
 
+### Bidirectional Communication
+
+Each TAK server has an **Enable RX** toggle that controls whether TrakBridge receives CoT messages from that server. When enabled, a dedicated receive coroutine runs alongside the transmit loop.
+
+Received messages are dispatched to all output handler plugin streams connected to that server.
+
+### TrakBridge Identity
+
+TrakBridge can announce itself as a named client on each TAK server, appearing in the TAK roster and optionally on the map.
+
+| Setting | Description |
+| ------- | ----------- |
+| **Enable Identity** | Toggle identity announcement on/off |
+| **Callsign** | Name displayed in the TAK roster |
+| **Role** | Team role (Team Member, Team Lead, HQ, Sniper, Medic, etc.) |
+| **Team Colour** | Colour for the identity marker (14 options) |
+| **MGRS Location** | Optional grid location to place TrakBridge on the map |
+
+When an MGRS location is set, TrakBridge appears as a team member on the map. Without a location, it appears in the roster only.
+
+See the full [TAK Server Identity](TAK-Server-Identity) guide for details.
+
 ## Stream Configuration
 
 ### Creating a Data Stream
@@ -109,8 +131,8 @@ Use the built-in connection tester:
 
 2. **Basic Settings**
    - **Stream Name**: Descriptive name for the stream
-   - **Stream Provider**: Select the GPS provider (Garmin, SPOT, Traccar)
-   - **TAK Server**: Select target TAK server
+   - **Stream Provider**: Select a GPS tracker, OSINT source, or output handler plugin
+   - **TAK Server**: Select one or more target TAK servers
    - **Active**: Enable/disable the stream
 
 3. **Timing Configuration**
