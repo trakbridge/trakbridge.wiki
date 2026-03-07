@@ -31,6 +31,8 @@ The Discord Handler Plugin forwards CoT messages received from TAK servers to Di
 5. Give it a name and copy the **Webhook URL**
 6. Paste the URL into the TrakBridge plugin configuration
 
+<img width="1138" height="787" alt="image" src="https://github.com/user-attachments/assets/d7f93e90-c140-449e-858e-51a465720c2c" />
+
 ### Bot Username
 
 When set, this overrides the default name configured on the Discord webhook. The bot will post messages using this username instead. This is useful if you want different TrakBridge streams to post under different names in the same channel (e.g., "TrakBridge Alerts" vs "TrakBridge Chat"). If left blank, the webhook's default name is used.
@@ -39,7 +41,7 @@ When set, this overrides the default name configured on the Discord webhook. The
 
 When set, this overrides the default avatar configured on the Discord webhook. Provide a direct URL to a publicly accessible image (PNG, JPG, or GIF). The image appears as the bot's profile picture next to each message. If left blank, the webhook's default avatar is used.
 
-<img width="1138" height="787" alt="image" src="https://github.com/user-attachments/assets/d7f93e90-c140-449e-858e-51a465720c2c" />
+<img width="1138" height="700" alt="image" src="https://github.com/user-attachments/assets/cbc1a424-6f83-4605-b512-3022ff3256ec" />
 
 ## Message Format Options
 
@@ -88,6 +90,8 @@ The following fields are included in rich embeds when the value is present:
 ## Message Rules
 
 Message rules control which CoT messages are forwarded and how they are formatted. Rules are evaluated in order — the **first matching rule wins**.
+
+<img width="1136" height="728" alt="image" src="https://github.com/user-attachments/assets/42fd692d-c898-4430-9e50-89d557580344" />
 
 ### Rule Structure
 
