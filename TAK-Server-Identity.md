@@ -1,6 +1,6 @@
 # TAK Server Identity
 
-TrakBridge can announce itself as a named client on each TAK server, appearing in the TAK roster and optionally on the map. This is configured per TAK server.
+TrakBridge can announce itself as a named client on each TAK server, appearing in the TAK roster and optionally on the map. This is configured per TAK server. In the future this will likely enable TAK Clients to send messages to the TrakBridge server and if a handler is configured the message will be passed. For example to an IRC connection. 
 
 ## Overview
 
