@@ -21,6 +21,8 @@ The Slack Handler Plugin forwards CoT messages received from TAK servers to Slac
 
 The webhook URL is stored encrypted and masked in the UI on edit to prevent accidental exposure.
 
+<img width="1136" height="878" alt="image" src="https://github.com/user-attachments/assets/5d4fce1d-0e00-45c1-8faa-2919415df26a" />
+
 ### Setting Up a Slack Webhook
 
 1. Go to [api.slack.com/apps](https://api.slack.com/apps) and create a new Slack App (or use an existing one)
@@ -28,6 +30,8 @@ The webhook URL is stored encrypted and masked in the UI on edit to prevent acci
 3. Click **Add New Webhook to Workspace**
 4. Select the channel you want messages posted to
 5. Copy the **Webhook URL** and paste it into the TrakBridge plugin configuration
+
+<img width="1138" height="297" alt="image" src="https://github.com/user-attachments/assets/2e993542-d49c-412b-b0fe-ebc50fab18f1" />
 
 ## Message Formatting
 
@@ -38,6 +42,11 @@ Block Kit messages render as markdown-formatted sections within Slack, supportin
 ## Message Rules
 
 Message rules control which CoT messages are forwarded and how they are formatted. Rules are evaluated in order — the **first matching rule wins**.
+
+<img width="1137" height="725" alt="image" src="https://github.com/user-attachments/assets/fbe0f467-3e28-4ba8-b6da-a1d1180d953b" />
+
+<img width="474" height="64" alt="image" src="https://github.com/user-attachments/assets/3de6a054-87a6-4f6d-8d7c-4e92511243ba" />
+
 
 ### Rule Structure
 
@@ -135,6 +144,8 @@ The geofence is a geographic bounding box that filters messages by location. Onl
 | North / South / East / West | Bounding box coordinates |
 
 An interactive Leaflet map is provided in the UI for drawing the geofence boundary visually.
+
+<img width="1139" height="750" alt="image" src="https://github.com/user-attachments/assets/b9d3a64f-2d20-402c-a625-1694685202a7" />
 
 ### Behaviour
 
