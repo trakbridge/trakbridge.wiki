@@ -10,6 +10,8 @@ When identity is enabled, TrakBridge sends a heartbeat CoT message every 30 seco
 
 Identity is configured on each TAK server under the **TrakBridge Identity** section.
 
+<img width="1092" height="76" alt="image" src="https://github.com/user-attachments/assets/d856f08d-e7ea-4dc6-b1c2-8cd7e8cb4df7" />
+
 | Field | Type | Required | Default | Description |
 | --- | --- | --- | --- | --- |
 | Enable Identity | toggle | No | Off | Enable TrakBridge identity announcement on this server |
@@ -50,6 +52,8 @@ When an MGRS location is set:
 - **Position**: Fixed at the MGRS grid location
 
 The MGRS location can be entered manually or selected using the interactive map in the configuration UI. Clicking the map auto-converts the coordinates to MGRS.
+
+<img width="1088" height="888" alt="image" src="https://github.com/user-attachments/assets/a3283291-6a3a-437d-b26f-58002e4b4f3a" />
 
 ### Without MGRS Location (Roster Only)
 
