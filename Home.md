@@ -11,20 +11,46 @@ New to TrakBridge? Start here:
 ## Documentation
 
 ### Core Guides
+
 - **[Installation](Installation-Guide)** - Docker and Python deployment options
 - **[Configuration](Configuration)** - TAK servers, streams, and plugins
+- **[TAK Server Identity](TAK-Server-Identity)** - Announce TrakBridge in the TAK roster
 - **[API Reference](API-Reference)** - Complete API documentation
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
-## Supported Providers
+### Plugin Guides
 
-| Provider | Status |
-|----------|---------|
-| **Garmin InReach** | ✅ Available |
-| **SPOT Tracker** | ✅ Available |
-| **Traccar** | ✅ Available | 
-| **Deepstate** | ✅ Available |
-| **LiveUAMap** | 🚧 Planned |
+- **[LiveUAMap Plugin](LiveUAMap-Plugin)** - OSINT geolocated news and conflict events
+- **[IRC Handler Plugin](IRC-Handler-Plugin)** - Forward TAK messages to IRC channels
+- **[Discord Handler Plugin](Discord-Handler-Plugin)** - Forward TAK messages to Discord
+- **[Slack Handler Plugin](Slack-Handler-Plugin)** - Forward TAK messages to Slack
+
+### Developer Guides
+
+- **[Plugin Development](Plugin-Development)** - Build custom input plugins
+- **[Handler Plugin Development](Handler-Plugin-Development)** - Build custom output handler plugins
+- **[Screenshots](Screenshots)** - Visual reference for the TrakBridge UI
+
+## Supported Plugins
+
+### Input Plugins (GPS Trackers & OSINT)
+
+| Plugin | Type | Status |
+| ---------- | --------- | --------- |
+| **Garmin InReach** | GPS Tracker | ✅ Available |
+| **SPOT Tracker** | GPS Tracker | ✅ Available |
+| **Traccar** | GPS Tracker | ✅ Available |
+| **Deepstate** | OSINT | ✅ Available |
+| **[LiveUAMap](LiveUAMap-Plugin)** | OSINT | ✅ Available |
+
+### Output Handler Plugins (Bidirectional TAK)
+
+| Plugin | Type | Status |
+| ---------- | --------- | --------- |
+| **[IRC](IRC-Handler-Plugin)** | Output | ✅ Available |
+| **[Discord](Discord-Handler-Plugin)** | Output | ✅ Available |
+| **[Slack](Slack-Handler-Plugin)** | Output | ✅ Available |
+| **Sample Custom Plugin** | Output | ✅ Available |
 
 ## Need Help?
 
