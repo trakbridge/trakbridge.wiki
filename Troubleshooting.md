@@ -57,6 +57,23 @@
    - Monitor resource usage
    - Check database performance
 
+5. **Handler Plugin Issues (IRC, Discord, Slack)**
+   - **Webhook errors**: Verify the webhook URL is correct and has not been revoked
+   - **IRC connection failures**: Check hostname, port, and SSL settings. Try setting Verify SSL to false for self-signed certificates
+   - **Messages not forwarding**: Ensure at least one message rule is configured and enabled. Verify the CoT type pattern matches expected messages
+   - **Duplicate messages**: The 5-second dedup window prevents most duplicates. Check if multiple rules match the same message type
+   - **Geofence filtering too aggressive**: Verify the bounding box coordinates cover the expected area. Messages without coordinates pass the geofence check
+
+6. **LiveUAMap Plugin Issues**
+   - **No events appearing**: Verify the API key is correct and at least one region is selected
+   - **HTTP 429 errors**: Rate limiting from the LiveUAMap API. Reduce poll frequency or event count
+   - **Timeout errors**: Increase the timeout value or reduce the number of selected regions
+
+7. **TrakBridge Identity Issues**
+   - **Identity not showing in ATAK**: Verify Enable Identity is toggled on and a callsign is set
+   - **Map marker missing**: Ensure a valid MGRS location is entered. Invalid MGRS falls back to roster-only mode
+   - **Identity disappears after restart**: Check database connectivity. The UID suffix is persisted to the database
+
 ### Debug Mode
 Enable debug mode for detailed error information:
 ```env
