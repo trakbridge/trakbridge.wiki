@@ -5,12 +5,16 @@
 TrakBridge is a comprehensive data stream bridge that forwards location data from various providers to TAK (Team Awareness Kit) servers. This guide covers first-time installation for both Docker and development environments.
 
 **Key Features:**
+- **Bidirectional TAK Communication**: Send and receive CoT messages to/from TAK servers
+- **Output Handler Plugins**: Forward TAK messages to IRC, Discord, and Slack channels
+- **OSINT Integration**: LiveUAMap geolocated news and conflict events on TAK maps
+- **TrakBridge Identity**: Announce TrakBridge as a named client in the TAK roster
 - **Multi-Provider Authentication**: OIDC, LDAP, and local database authentication
 - **Role-Based Access Control**: Viewer, User, Operator, and Admin roles
-- **Plugin Categorization**: Dynamic Categories for organized data source management
+- **Plugin Categorization**: Dynamic categories for organized data source management
 - **Automatic Initial Admin**: Bootstrap service creates initial admin on first startup
-- **Plugin Architecture**: Extensible system with external plugin support via Docker volumes
-- **Security Hardened**: Field-level encryption, JSON validation, and comprehensive security controls
+- **Plugin Architecture**: Extensible system with input and output plugin support via Docker volumes
+- **Security Hardened**: CSRF protection, session hardening, HTTP security headers, XML security, field-level encryption
 - **Enterprise Ready**: SSL/TLS, backup & recovery, multi-database support
 
 ### Software Requirements
@@ -218,8 +222,11 @@ TrakBridge automatically creates an initial admin user on first startup:
 
 ### 2. Configure Data Sources
 1. **Navigate to Streams** → Create Stream
-2. **Select category**: OSINT, Tracker, or EMS from the dropdown
-3. **Choose provider**: Select from categorized options (Deepstate, Garmin InReach, SPOT, Traccar, etc.)
+2. **Select category**: OSINT, Tracker, EMS, or Output from the dropdown
+3. **Choose provider**: Select from categorized options
+   - **Trackers**: Garmin InReach, SPOT, Traccar
+   - **OSINT**: Deepstate, LiveUAMap
+   - **Output Handlers**: IRC, Discord, Slack
 4. **Configure credentials** and settings specific to the selected provider
 5. **Test connection** before saving to verify functionality
 
